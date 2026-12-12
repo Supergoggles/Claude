@@ -1,0 +1,29 @@
+{
+  "name": "supergoggles",
+  "displayName": "Supergoggles",
+  "version": "1.0.0",
+  "description": "Search, ask, save and organise everything in your Supergoggles notebook: links, articles, YouTube videos, notes, photos, voice notes, files and documents.",
+  "author": {
+    "name": "Supergoggles",
+    "email": "support@supergoggles.ai",
+    "url": "https://supergoggles.ai"
+  },
+  "homepage": "https://supergoggles.ai",
+  "repository": "https://github.com/Supergoggles/Claude",
+  "license": "MIT",
+  "keywords": ["notes", "notebook", "bookmarks", "read-later", "research", "knowledge-base", "second-brain"],
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://supergoggles.ai/contact",
+  "privacyPolicyUrl": "https://supergoggles.ai/privacy",
+  "termsOfServiceUrl": "https://supergoggles.ai/terms",
+  "network": { "hosts": ["supergoggles.ai"] },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Supergoggles API key",
+      "description": "Make one in Supergoggles under Settings › Connections › API key. It starts with sg_live_.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "supergoggles",
+  "description": "Search, ask, save and organise your Supergoggles notebook from Claude.",
+  "owner": {
+    "name": "Supergoggles",
+    "email": "support@supergoggles.ai"
+  },
+  "plugins": [
+    {
+      "name": "supergoggles",
+      "source": "./",
+      "description": "Search, ask, save and organise everything in your Supergoggles notebook."
+    }
+  ]
+}
