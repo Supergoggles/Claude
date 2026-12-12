@@ -1,6 +1,6 @@
 ---
 name: tidy-inbox
-description: Suggests where each note waiting in the Supergoggles Inbox should go, then files the ones the user approves. Use when the user asks to tidy, sort, clear or file their Supergoggles Inbox.
+description: "Suggests where each note waiting in the Supergoggles Inbox should go, then files the ones the user approves. Use when the user asks to tidy, sort, clear or file their Supergoggles Inbox."
 ---
 
 # Tidy the Inbox

@@ -1,7 +1,7 @@
 ---
 name: research-and-save
-description: Researches a topic on the web and saves the best few sources to Supergoggles. Use when the user asks to research something and save it, find articles for their notebook, or "find and save" sources about a topic.
-argument-hint: "[topic]"
+description: "Researches a topic on the web and saves the best few sources to Supergoggles. Use when the user asks to research something and save it, find articles for their notebook, or \"find and save\" sources about a topic."
+argument-hint: '[topic]'
 ---
 
 # Research and save

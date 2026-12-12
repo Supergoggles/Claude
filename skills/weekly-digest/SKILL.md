@@ -1,6 +1,6 @@
 ---
 name: weekly-digest
-description: A short digest of everything saved to Supergoggles in the last 7 days, grouped by theme. Use when the user asks "what did I save this week?", for a weekly roundup, recap or digest of their Supergoggles notes.
+description: "A short digest of everything saved to Supergoggles in the last 7 days, grouped by theme. Use when the user asks \"what did I save this week?\", for a weekly roundup, recap or digest of their Supergoggles notes."
 ---
 
 # Weekly digest

@@ -11,17 +11,24 @@
   "homepage": "https://supergoggles.ai",
   "repository": "https://github.com/Supergoggles/Claude",
   "license": "MIT",
-  "keywords": ["notes", "notebook", "bookmarks", "read-later", "research", "knowledge-base", "second-brain"],
-  "icon": "./assets/icon.png",
+  "keywords": [
+    "notes",
+    "notebook",
+    "bookmarks",
+    "read-later",
+    "research",
+    "knowledge-base",
+    "second-brain"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://supergoggles.ai/contact",
   "privacyPolicyUrl": "https://supergoggles.ai/privacy",
   "termsOfServiceUrl": "https://supergoggles.ai/terms",
-  "network": { "hosts": ["supergoggles.ai"] },
   "userConfig": {
     "api_key": {
       "type": "string",
       "title": "Supergoggles API key",
-      "description": "Make one in Supergoggles under Settings › Connections › API key. It starts with sg_live_.",
+      "description": "Make one in Supergoggles under Settings \u203a Connections \u203a API key. It starts with sg_live_.",
       "required": true,
       "sensitive": true
     }

@@ -1,7 +1,7 @@
 ---
 name: group-briefing
-description: Briefs the user on everything in one Supergoggles group: main themes, key facts and anything unfinished. Use when the user asks to be briefed on, summarise or catch up on a group or project in Supergoggles.
-argument-hint: "[group name]"
+description: "Briefs the user on everything in one Supergoggles group: main themes, key facts and anything unfinished. Use when the user asks to be briefed on, summarise or catch up on a group or project in Supergoggles."
+argument-hint: '[group name]'
 ---
 
 # Brief me on a group

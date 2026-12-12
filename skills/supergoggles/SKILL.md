@@ -1,6 +1,6 @@
 ---
 name: supergoggles
-description: How to work with the user's Supergoggles notebook through the Supergoggles tools. Use whenever the user mentions Supergoggles, their notebook, notes, saved links, articles, read-later list, groups or topics, asks "what have I saved about…", or asks to save, file, move, rename or trash something in Supergoggles.
+description: "How to work with the user's Supergoggles notebook through the Supergoggles tools. Use whenever the user mentions Supergoggles, their notebook, notes, saved links, articles, read-later list, groups or topics, asks \"what have I saved about…\", or asks to save, file, move, rename or trash something in Supergoggles."
 ---
 
 # Working with Supergoggles

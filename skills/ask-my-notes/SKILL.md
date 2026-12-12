@@ -1,7 +1,7 @@
 ---
 name: ask-my-notes
-description: Answers a question from what the user has saved in Supergoggles, naming the notes used. Use when the user asks a question about their own saved material, e.g. "according to my notes…", "what did that article I saved say about…".
-argument-hint: "[question]"
+description: "Answers a question from what the user has saved in Supergoggles, naming the notes used. Use when the user asks a question about their own saved material, e.g. \"according to my notes…\", \"what did that article I saved say about…\"."
+argument-hint: '[question]'
 ---
 
 # Ask my notes
